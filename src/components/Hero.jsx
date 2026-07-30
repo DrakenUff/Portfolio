@@ -1,6 +1,5 @@
-import progileImg from '../profile.jpg'
-import React from 'react'
-import heroImg from '../assets/hero.png'
+import React from "react";
+import heroImg from "../assets/hero.png";
 
 const Hero = () => {
   return (
