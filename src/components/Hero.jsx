@@ -1,3 +1,4 @@
+import progileImg from '../profile.jpg'
 import React from 'react'
 import heroImg from '../assets/hero.png'
 
@@ -22,7 +23,7 @@ const Hero = () => {
       </div>
 
       <div className="hero-image-wrap">
-        <img src="src/profile.jpeg" alt="Portrait" className="hero-image" />
+        <img src="/profile.jpeg" alt="Portrait" className="hero-image" />
         <span className="base">🐍 Python</span>
         <span className="framework">🐼 Pandas</span>
         <span className="vite">🤖 scikit-learn</span>
