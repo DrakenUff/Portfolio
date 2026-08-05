@@ -64,9 +64,9 @@ const Contact = () => {
       </form>
 
       <div className="contact-socials">
-        <a href="https://github.com" className="social-link" aria-label="GitHub">🐙</a>
-        <a href="https://linkedin.com" className="social-link" aria-label="LinkedIn">💼</a>
-        <a href="mailto:you@example.com" className="social-link" aria-label="Email">✉️</a>
+        <a href="https://github.com/DrakenUff" className="social-link" aria-label="GitHub">🐙</a>
+        <a href="https://www.linkedin.com/in/rikesh-khatri-5b36723a1/" className="social-link" aria-label="LinkedIn">💼</a>
+        <a href="rikeshkhatri2003.com" className="social-link" aria-label="Email">✉️</a>
       </div>
     </section>
   )

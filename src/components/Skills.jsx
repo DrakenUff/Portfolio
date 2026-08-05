@@ -3,6 +3,7 @@ import React from 'react'
 const skills = [
   { icon: '🐍', name: 'Python', level: 'Advanced' },
   { icon: '📊', name: 'Matplotlib', level: 'Advanced' },
+  { icon: '📈', name: 'Power BI', level: 'Advanced' },
   { icon: '🗄️', name: 'MySQL', level: 'Advanced' },
   { icon: '🔧', name: 'Git & GitHub', level: 'Advanced' },
   { icon: '🐼', name: 'Pandas', level: 'Basics' },
