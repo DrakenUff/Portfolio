@@ -18,7 +18,14 @@ const Header = () => {
           <a href="#skills" className="nav-link">Skills</a>
           <a href="#projects" className="nav-link">Work</a>
           <a href="#contact" className="nav-link">Contact</a>
-          <button className="btn-primary btn-resume">Resume</button>
+          <a
+            href="/Rikesh_Khatri_Resume.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="btn-primary btn-resume"
+          >
+            Resume
+          </a>
         </nav>
 
         <button
@@ -48,7 +55,16 @@ const Header = () => {
         <a href="#skills" className="nav-link" onClick={() => setIsOpen(false)}>Skills</a>
         <a href="#projects" className="nav-link" onClick={() => setIsOpen(false)}>Work</a>
         <a href="#contact" className="nav-link" onClick={() => setIsOpen(false)}>Contact</a>
-        <button className="btn-primary" style={{ alignSelf: 'flex-start' }}>Resume</button>
+        <a
+          href="/Rikesh_Khatri_Resume.pdf"
+          target="_blank"
+          rel="noreferrer"
+          className="btn-primary"
+          style={{ alignSelf: 'flex-start' }}
+          onClick={() => setIsOpen(false)}
+        >
+          Resume
+        </a>
       </div>
     </header>
   )
